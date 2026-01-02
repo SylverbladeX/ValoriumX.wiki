@@ -1,209 +1,23 @@
-# 🧬 VALORIUM X WIKI — VERSION 2025-2026
-## Complete Documentation Package
-## Date: 2025-12-09
+<html>
+<body>
+<!--StartFragment--><h1 style="white-space: normal;">🧬 VALORIUM X WIKI — VERSION 2025–2026</h1><p style="white-space: normal;"><span style="white-space: pre-wrap;"><strong style="white-space: pre-wrap;">Complete Documentation Package</strong>  
+<strong style="white-space: pre-wrap;">Date:</strong> 2025‑12‑09</span></p><div style="white-space: normal;"></div><h2 style="white-space: normal;">📋 Executive Summary</h2><p style="white-space: normal;"><span style="white-space: pre-wrap;">This package contains the complete and up‑to‑date documentation of the Valorium X Wiki, including all innovations introduced in December 2025.</span></p><p style="white-space: normal;"><span style="white-space: pre-wrap;"><strong style="white-space: pre-wrap;">Total:</strong> 34 Markdown files</span></p><div style="white-space: normal;"></div><h2 style="white-space: normal;">🆕 New Pages (Current Session)</h2><div style="white-space: normal;"><div style="white-space: normal;">
+Page | File | Description
+-- | -- | --
+30 | Genetic-Flow.md | Two‑parent inheritance (DNA innovation)
+31 | Spiking-Cortex.md | Neural Nodes architecture
+32 | Genesis-Block-Explained.md | “Would you be there when Bitcoin started?”
+33 | Volumetric-Structure-Theory.md | Structural coherence, density, and emergence in code systems
 
----
-
-# 📋 SOMMAIRE EXÉCUTIF
-
-Ce package contient la documentation **complète et à jour** du Wiki Valorium X, incluant toutes les innovations de décembre 2025.
-
-**Total: 34 fichiers Markdown**
-
----
-
-# 🆕 NOUVELLES PAGES (Session actuelle)
-
-| Page | Fichier | Description |
-|------|---------|-------------|
-| **30** | Genetic-Flow.md | Héritage à 2 parents (innovation ADN) |
-| **31** | Spiking-Cortex.md | Architecture Neural Nodes |
-| **32** | Genesis-Block-Explained.md | "Would you be there when Bitcoin started?" |
-
----
-
-# ✏️ PAGES MODIFIÉES
-
-| Page | Modifications |
-|------|---------------|
-| **home.md** | TOC complet, 6 innovations, Roadmap 2025-2026, statut mis à jour |
-| **03.-Tokenomics** | Early Believers (3%), Dev Teams (2%), Genesis (5%) |
-| **04.-Architecture** | Section Genetic Flow ajoutée |
-| **08.-Tokenomics-Incentives** | Tableau allocation mis à jour |
-| **11.-CIP-Consensus** | Intégration Genetic Link |
-| **15.-UTXO-DNA** | Intégration Genetic Flow |
-| **19.-Governance** | Section "1 Owner = 1 Vote" |
-| **28.-Roadmap** | Statuts December 2025 |
-
----
-
-# 📊 TOKENOMICS v2 — ALLOCATION FINALE
-
-| Catégorie | % | Tokens | Description |
-|-----------|---|--------|-------------|
-| Network & Staking Rewards | 35% | 350M | Émis sur 10-20 ans |
-| Foundation & R&D | 15% | 150M | Infra, audits, AI |
-| **🧬 Genesis Participants** | 5% | 50M | Validators + Neural Nodes + Community |
-| **🔥 Early Believers** | 3% | 30M | Ceux qui ont cru ET/OU acheté mineur avant Genesis |
-| **💻 Dev Teams** | 2% | 20M | Contributeurs code/docs |
-| Team & Founder | 10% | 100M | Vesting 5 ans |
-| Community Treasury (DAO) | 10% | 100M | Grants, bounties |
-| Airdrops & Incentives | 15% | 150M | Futurs adopteurs |
-| Strategic Reserve | 5% | 50M | Ouvert aux discussions, pas de contrôle VC |
-| **TOTAL** | **100%** | **1B** | |
-
----
-
-# 🔥 EARLY BELIEVERS — DÉFINITION
-
-**Critères d'éligibilité:**
-- ✅ **Pas de KYC obligatoire** — relation de confiance
-- ✅ **Pas obligé d'être inscrit** — nicknames protègent l'identité
-- ✅ Ceux qui ont **CRU** au projet avant Genesis
-- ✅ Ceux qui ont **ACHETÉ UN MINEUR** avant Genesis
-- ✅ **ET/OU** = l'un ou l'autre suffit
-
-**Vesting:**
-- 50% unlock immédiat (ils ont déjà prouvé leur foi)
-- 50% sur 6 mois
-
----
-
-# 🗳️ GOUVERNANCE — 1 PROPRIO = 1 VOTE
-
-**Principes:**
-- ❌ **PAS** de vote proportionnel aux tokens
-- ✅ **1 propriétaire = 1 vote**
-- ✅ **1 entité = 1 vote** (même avec plusieurs mineurs)
-
-**Protection anti-baleine:**
-- Compagnie avec 10 mineurs = 1 vote
-- Particulier avec 3 mineurs = 1 vote
-
----
-
-# 🧠 SPIKING-CORTEX — ARCHITECTURE
-
-```
-CORTEX LLM (Raisonnement global)
-       ↓
-EVENT BUS (gRPC/Protobuf)
-       ↓
-ADAPTER AI + NODE VXR
-       ↓
-MEMPOOL BUFFER + STENCILS
-       ↓
-CONSENSUS + LEDGER ADN (Double Helix)
-       ↓
-NEURAL NODES (VX-Series Miners)
-```
-
----
-
-# 🌟 GENESIS BLOCK — LE MESSAGE
-
-> **"Would you be there when Bitcoin started if you had a chance?"**
-
-Le Genesis Block = Block #0 = Le moment ZÉRO.
-
-- Bitcoin Genesis (2009): ~10 personnes comprenaient
-- Aujourd'hui: Des millions regrettent de ne pas avoir été là
-
-**Valorium X Genesis = Votre chance d'être là au début.**
-
----
-
-# 🗓️ ROADMAP 2025-2026
-
-| Phase | Timeline | Status |
-|-------|----------|--------|
-| Foundation | 2024-2025 | ✅ Complete |
-| Innovation | Dec 2025 | ✅ Complete |
-| Hardware (VX-Series) | Q1 2026 | 🔄 In Production |
-| Community | Q1-Q2 2026 | 🔜 Coming |
-| Genesis Block | Q2-Q3 2026 | 🔜 Coming |
-| Mainnet | 2026-2027 | 🔜 Coming |
-
----
-
-# 📁 LISTE COMPLÈTE DES FICHIERS (34)
-
-```
-home.md
-_Footer.md
-01.-Vision-&-Philosophy.md
-02.-Legal-&-Disclaimers.md
-03.-Tokenomics-of-Valorium-X.md ✏️
-04.-Architecture-&-Protocol-Layers.md ✏️
-05.-Governance-&-DAO.md
-06.-Ecosystem-&-Use-Cases.md
-07.-Roadmap-&-Milestones.md
-08.-Tokenomics-&-Incentives.md ✏️
-09.-FAQ-&-Community.md
-10.-Security-&-Audit.md
-11.-CIP-Consensus.md ✏️
-12.-Consensus.md
-13.-Core-Concepts.md
-14.-Disclaimer-(Ethical-&-Legal).md
-15.-Entangled-Parcel-Model-(UTXO-DNA).md ✏️
-16.-FAQ-&-Glossary.md
-17.-Genesis-Block-&-Genesis-Code.md
-18.-Glossary.md
-19.-Governance.md ✏️
-20.-G-Quadruplex-Buffer.md
-21.-Immutable-Laws.md
-22.-Key-Features.md
-23.-MANIFESTO.md
-24.-Neural-Node.md
-25.-Nodes.md
-26.-Optical-Matrix.md
-27.-Proof-of-Useful-Work.md
-28.-Roadmap.md ✏️
-29.-Valorium-X-Wallet.md
-30.-Genetic-Flow.md 🆕
-31.-Spiking-Cortex.md 🆕
-32.-Genesis-Block-Explained.md 🆕
-```
-
----
-
-# 🚀 DÉPLOIEMENT GIT
-
-```bash
-# Cloner le wiki
-git clone https://github.com/SylverbladeX/ValoriumX.wiki.git
-cd ValoriumX.wiki
-
-# Copier TOUS les fichiers .md de ce package
-cp /path/to/VALORIUM-X-Wiki-2025-2026/*.md .
-
-# Commit et push
-git add .
-git commit -m "🧬 Wiki 2025-2026: Genetic Flow + Spiking-Cortex + Early Believers + Genesis Explained + 1 Owner = 1 Vote"
-git push
-```
-
----
-
-# ✅ CHECKLIST DÉPLOIEMENT
-
-- [ ] Copier les 34 fichiers .md
-- [ ] Vérifier que home.md s'affiche correctement
-- [ ] Vérifier les liens internes [[page]]
-- [ ] Tester navigation footer
-- [ ] Confirmer Tokenomics v2 visible
-- [ ] Confirmer page 32 (Genesis Explained) accessible
-
----
-
-# 📞 CONTACT
-
-**Projet:** Valorium X
-**Fondateur:** Sylver Blade X
-**Site:** valoriumx.org
-**GitHub:** github.com/SylverbladeX/ValoriumX
-
----
-
-© 2025-2026 Valorium X — All Rights Reserved
-*Document généré le 2025-12-09*
+</div><div style="white-space: normal;"></div></div><div style="white-space: normal;"></div><h2 style="white-space: normal;">📁 Full File List (34)</h2><ul style="white-space: normal;"><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;"><span role="button" tabindex="0" data-url="https://home.md" aria-label="home.md, vous serez amené(e) à home.md" style="white-space: pre-wrap;">home.md</span></span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">_Footer.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">01.-Vision-&amp;-Philosophy.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">02.-Legal-&amp;-Disclaimers.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">03.-Tokenomics-of-Valorium-X.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">04.-Architecture-&amp;-Protocol-Layers.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">05.-Governance-&amp;-DAO.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">06.-Ecosystem-&amp;-Use-Cases.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">07.-Roadmap-&amp;-Milestones.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">08.-Tokenomics-&amp;-Incentives.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">09.-FAQ-&amp;-Community.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">10.-Security-&amp;-Audit.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">11.-CIP-Consensus.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">12.-Consensus.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">13.-Core-Concepts.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">14.-Disclaimer-(Ethical-&amp;-Legal).md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">15.-Entangled-Parcel-Model-(UTXO-DNA).md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">16.-FAQ-&amp;-Glossary.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">17.-Genesis-Block-&amp;-Genesis-Code.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">18.-Glossary.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">19.-Governance.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">20.-G-Quadruplex-Buffer.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">21.-Immutable-Laws.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">22.-Key-Features.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">23.-MANIFESTO.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">24.-Neural-Node.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">25.-Nodes.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">26.-Optical-Matrix.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">27.-Proof-of-Useful-Work.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">28.-Roadmap.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">29.-Valorium-X-Wallet.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">30.-Genetic-Flow.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">31.-Spiking-Cortex.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">32.-Genesis-Block-Explained.md</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">33.-Volumetric-Structure-Theory.md</span></p></li></ul><div style="white-space: normal;"></div><h2 style="white-space: normal;">🚀 Git Deployment</h2><div style="white-space: normal;"><div style="white-space: normal;"><div style="white-space: normal;"><span style="white-space: normal;">bash</span><button type="button" title="Réduisez l’extrait de code" aria-expanded="true" style="white-space: normal;"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M8.46967 4.21967C8.17678 4.51256 8.17678 4.98744 8.46967 5.28033L15.1893 12L8.46967 18.7197C8.17678 19.0126 8.17678 19.4874 8.46967 19.7803C8.76256 20.0732 9.23744 20.0732 9.53033 19.7803L16.7803 12.5303C17.0732 12.2374 17.0732 11.7626 16.7803 11.4697L9.53033 4.21967C9.23744 3.92678 8.76256 3.92678 8.46967 4.21967Z"></path></svg></button></div><div style="white-space: normal;"></div></div><div class="rounded-b-xl bg-background-static-850 px-4 pb-1.5 dark:bg-background-static-900"><div style="white-space: pre;"><pre style="white-space: pre;"><code style="white-space: pre;"><span style="white-space: pre;">git </span><span style="white-space: pre;"><span style="white-space: pre;">clone</span></span><span style="white-space: pre;"> </span><span style="white-space: pre;">https://github.com/SylverbladeX/ValoriumX.wiki.git
+</span><span style="white-space: pre;"><span style="white-space: pre;">cd</span></span><span style="white-space: pre;"> </span><span style="white-space: pre;">ValoriumX.wiki
+</span><span style="white-space: pre;"><span style="white-space: pre;">cp</span></span><span style="white-space: pre;"> </span><span style="white-space: pre;">/path/to/VALORIUM-X-Wiki-2025-2026/*.md </span><span style="white-space: pre;">.
+</span><span style="white-space: pre;">git </span><span style="white-space: pre;">add </span><span style="white-space: pre;">.
+</span><span style="white-space: pre;">git </span><span style="white-space: pre;">commit </span><span style="white-space: pre;">-m </span><span style="white-space: pre;"><span style="white-space: pre;">"🧬 Wiki 2025-2026: Genetic Flow + Spiking-Cortex + Early Believers + Genesis Explained + 1 Owner = 1 Vote"</span></span><span style="white-space: pre;">
+</span><span style="white-space: pre;">git </span><span style="white-space: pre;">push
+</span></code></pre></div></div></div><div style="white-space: normal;"></div><h2 style="white-space: normal;">✅ Deployment Checklist</h2><ul style="white-space: normal;"><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Copy all 34 .md files</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Verify <span role="button" tabindex="0" data-url="https://home.md" aria-label="home.md, vous serez amené(e) à home.md" style="white-space: pre-wrap;">home.md </span> displays correctly</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Check internal links</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Test footer navigation</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Confirm Tokenomics v2 is visible</span></p></li><li style="white-space: normal;"><p style="white-space: normal;"><span style="white-space: pre-wrap;">Confirm page 32 is accessible</span></p></li></ul><div style="white-space: normal;"></div><h2 style="white-space: normal;">📞 Contact</h2><p style="white-space: normal;"><span style="white-space: pre-wrap;"><strong style="white-space: pre-wrap;">Project:</strong> Valorium X
+<strong style="white-space: pre-wrap;">Founder:</strong> Sylver Blade X
+<strong style="white-space: pre-wrap;">Website:</strong> <span role="button" tabindex="0" data-url="https://valoriumx.org" aria-label="valoriumx.org, vous serez amené(e) à valoriumx.org" style="white-space: pre-wrap;">valoriumx.org</span>
+<strong style="white-space: pre-wrap;">GitHub:</strong> <span role="button" tabindex="0" data-url="https://github.com/SylverbladeX" aria-label="github.com/SylverbladeX, vous serez amené(e) à github.com" style="white-space: pre-wrap;">github.com/SylverbladeX</span></span></p><!--EndFragment-->
+</body>
+</html>
