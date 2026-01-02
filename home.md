@@ -10,7 +10,7 @@ Here you will find information about the project vision, governance, technical d
 
 - [[01 Vision Philosophy]]
 - [[02 Legal Disclaimers]]
-- [[03. Tokenomics of Valorium X]]
+- [[03 Tokenomics of Valorium X]]
 - [[04 Architecture & Protocol Layers]]
 - [[05 Governance & DAO]]
 - [[06 Ecosystem & Use Cases]]
