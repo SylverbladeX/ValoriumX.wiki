@@ -16,18 +16,18 @@ Here you will find information about the project vision, governance, technical d
 - [[06. Ecosystem & Use Cases]]
 - [[07. Roadmap & Milestones]]
 - [[08. Tokenomics & Incentives]]
-- [[09 FAQ Community]]
-- [[10 Security Audit]]
+- [[09. FAQ Community]]
+- [[10. Security Audit]]
 - [[11. CIP Consensus]]
 - [[12. Consensus]]
 - [[13. Core Concepts]]
 - [[14. Disclaimer (Ethical & Legal)]]
-- [[15. Entangled Parcel Model (UTXO‐DNA)]]
+- [[15. Entangled Parcel Model (UTXO-DNA)]]
 - [[16. FAQ & Glossary]]
 - [[17. Genesis Block & Genesis Code]]
 - [[18. Glossary]]
 - [[19. Governance]]
-- [[20. Quadruplex Buffer]]
+- [[20. G-Quadruplex Buffer]]
 - [[21. Immutable Laws]]
 - [[22. Key Features]]
 - [[23. MANIFESTO]]
@@ -36,9 +36,9 @@ Here you will find information about the project vision, governance, technical d
 - [[26. Optical Matrix]]
 - [[27. Proof of Useful Work]]
 - [[28. Roadmap]]
-- [[29 ValoriumX Wallet]]
+- [[29. ValoriumX Wallet]]
 - [[30. Genetic Flow]] 🆕
-- [[31. Spiking Cortex]] 🆕
+- [[31. Spiking-Cortex]] 🆕
 - [[32. Genesis Block Explained]] 🆕
 - [[33. Volumetric Structure Theory (VST) for Sovereign Software Systems]] 🆕
 
@@ -54,7 +54,7 @@ Valorium X now implements **Genetic Flow** — a revolutionary two-parent transa
 ### 🧠 Spiking-Cortex Architecture
 The **Spiking-Cortex** integrates cognitive reasoning (Cortex LLM), distributed spiking neural networks (SNN), and the bio-inspired DNA Ledger into a unified execution framework for Neural Nodes.
 
-→ [[31. Spiking Cortex]]
+→ [[31. Spiking-Cortex]]
 
 ### 🔥 Early Believers & Genesis Rewards
 New tokenomics categories recognize those who believed in Valorium X from the beginning:
