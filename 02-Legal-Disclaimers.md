@@ -75,7 +75,7 @@ Any other website, platform, or domain is not affiliated with Valorium X unless 
 
 ### Token Ticker (Proposed) + Anti-Impersonation
 Proposed ticker: **VQXAI**.
-Tickers are not globally reserved. Any “VQXAI” token is NOT official unless verified via https://vqxai.com/verify.
+Tickers are not globally reserved. Any “VQXAI” token is NOT official unless verified via https://vqxai.com/verify.html
 
 > Any other tickers (such as “VLX”, “VALORIUM”, etc.) refer to unrelated entities or projects and are not associated with Valorium X.
 
