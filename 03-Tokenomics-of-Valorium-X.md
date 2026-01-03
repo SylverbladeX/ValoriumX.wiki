@@ -1,56 +1,63 @@
-# 03. Tokenomics of Valorium X (Public Summary)
+# 03. Tokenomics of Valorium X — Public Summary
 
-> Public principles of the economic model. Parameters evolve through DAO/VIP governance and may change before Genesis.
-
----
-
-## Purpose of the Token ($VQXAI)
-$VQXAI exists to power the network:
-- protocol fees (network usage),
-- validator participation (security),
-- governance (VIP / DAO),
-- ecosystem utilities (apps, marketplace, services).
+> This document is a **public overview** of the economic model.  
+> Parameters, percentages, schedules, and program rules may evolve through the DAO/VIP process.
+> **Not financial advice.**
 
 ---
 
-## Foundational Principles
-- **Utility-first:** value derives from usage and security contribution.
-- **Fair distribution:** transparent mechanisms, no hidden flows.
-- **DAO-first control:** meaningful changes go through governance.
-- **Long-term sustainability:** incentives designed to avoid short-lived hype cycles.
+## 03.0. Purpose of the Token
+$VQXAI is designed as an ecosystem utility token used for:
+- Network fees (transactions and protocol operations)
+- Participation incentives (security, validation, useful computation)
+- Governance processes (VIP proposals and community decisions)
+- Ecosystem utility (marketplace and protocol services)
 
 ---
 
-## Supply & Distribution (Public Layer)
-The project targets a capped supply model and publishes allocations through governance-approved releases.
-
-Public categories include:
-- Network incentives (validators / security contributors)
-- Community treasury (public goods, grants)
-- Foundation & R&D (infrastructure, audits, research)
-- Builders & contributors (engineering, docs, ecosystem work)
-- Genesis & early participation (governance-defined)
-
-> Detailed percentages, vesting schedules, and eligibility rules are released as part of signed governance packages and may require controlled disclosure.
+## 03.1. Design Principles
+- **Utility-first**: value should be tied to real usage and network contribution
+- **Fair distribution goals**: avoid hidden allocations; aim for transparency
+- **Sustainability**: incentives should not rely on unrealistic fixed yields
+- **Governance-controlled evolution**: changes must pass a formal VIP/DAO process
 
 ---
 
-## Fees, Burns, Buybacks (Principles Only)
-Network fees can be used (subject to DAO decisions) for:
-- operations,
-- security funding,
-- ecosystem growth,
-- potential deflationary mechanisms (burn/buyback).
+## 03.2. Distribution (Public Philosophy)
+Valorium X aims to structure distribution around:
+- Community participation and public mechanisms
+- Builders and maintainers who contribute to the protocol and documentation
+- Security contributors (testing, audits, bug reports)
+- Long-term ecosystem resilience (treasury and public goods funding)
 
-No fixed APY or guarantees are promised.
+> Exact allocations and schedules are defined in signed specifications and may be updated via governance.
 
 ---
 
-## Governance & Transparency
-- Governance proposals (VIP) define parameters.
-- On-chain transparency is a design goal for finalized allocations.
+## 03.3. Incentives (High Level)
+Potential incentive families include:
+- Validation/security incentives (validators and network operators)
+- Useful computation incentives (where applicable)
+- Contribution incentives (development, documentation, research, community work)
+
+---
+
+## 03.4. Fee Sinks & Supply Discipline (High Level)
+The system explores supply discipline mechanisms such as:
+- Burning (protocol-defined sink)
+- Treasury funding (public goods, security, ecosystem growth)
+- Market operations (if ever used, published transparently and governed)
+
+> Numeric splits, APY ranges, and market operations are not committed here.
+
+---
+
+## 03.5. Governance & Transparency
+- Major economic changes require a formal VIP/DAO vote
+- Public reporting is preferred for treasury and major protocol flows
+- Security-sensitive or market-sensitive details may be disclosed via controlled review
 
 ---
 
 ## Navigation
-← Legal & Disclaimers | → Architecture & Protocol Layers
+← [[02 Legal Disclaimers]] | [[04 Architecture & Protocol Layers]] →
