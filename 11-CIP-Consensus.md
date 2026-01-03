@@ -1,54 +1,60 @@
-# 11. CIP Consensus — Public Overview
+# 11. CIP Consensus — Public Overview (CIP Layer)
 
-## What CIP Is
-CIP is Valorium X’s multi-stage validation approach inspired by biological defense-in-depth:
-- isolate early,
-- filter progressively,
-- validate collectively,
-- finalize with structural integrity constraints.
+## 1. Purpose
+CIP (Cryptographic Interlocking Proof) is a protocol layer designed to strengthen ledger integrity through:
+- **Interlocking proofs** between successive states
+- A **defense-in-depth validation pipeline**
+- A focus on **tamper-resistance goals** and high-coherence execution
 
-CIP is designed to reduce attack surface, increase determinism, and keep security properties enforceable.
-
----
-
-## The Validation Pipeline (High-Level)
-1) **Eligibility & Health**
-   - Only eligible validators can participate (policy + integrity requirements).
-
-2) **Staging / Buffering**
-   - Transactions and blocks enter a dedicated staging area before consensus finalization.
-
-3) **Integrity & Consistency Checks**
-   - Structural checks are applied to enforce format, context consistency, and safety boundaries.
-
-4) **Reputation & Risk Gating**
-   - The system can apply adaptive friction to suspicious or low-confidence activity.
-
-5) **Committee Validation**
-   - A committee validates candidates through the consensus mechanism.
-
-6) **Structural Linking**
-   - Ledger integrity is reinforced by structural linking constraints (public properties described in “Genetic Flow”).
-
-7) **Finalization**
-   - Once constraints are satisfied, data is finalized and becomes immutable under protocol rules.
+> This page is a **public overview**. Implementation ordering, thresholds, and security-sensitive parameters are intentionally withheld.
 
 ---
 
-## Why This Matters
-- **Defense-in-depth:** no single checkpoint decides everything.
-- **Reduced exploitability:** fewer exposed “handles” for adversaries.
-- **Audit-friendly:** the public model is understandable; deeper verification exists for vetted review.
+## 2. Security Goals (High Level)
+CIP is designed to reduce attack surface by emphasizing:
+- **Pre-validation filtering** (policy + safety checks)
+- **Reputation-aware participation** (anti-spam / anti-sybil goals)
+- **Buffered validation** for anomaly containment
+- **Finalization** with interlocked proof material
 
 ---
 
-## Controlled Disclosure (Security)
-Exact thresholds, internal audit heuristics, and enforcement rules are security-critical.  
-They may be shared with vetted auditors/partners under controlled review.
+## 3. Pipeline (Abstracted)
+A typical validation flow can be summarized as:
+
+1) **Candidate selection**
+   - A set of eligible participants is chosen using protocol-defined criteria.
+
+2) **Pre-validation**
+   - Nodes and payloads must satisfy baseline compliance and safety constraints.
+
+3) **Buffered processing**
+   - Candidate payloads enter a protected staging area where structural checks occur.
+
+4) **Collective validation**
+   - A validation committee evaluates acceptance according to the consensus rules.
+
+5) **Interlocking proof step**
+   - Proof material is linked to prior state(s) to raise tamper-resistance.
+
+6) **Finalization**
+   - Accepted state transitions are recorded and become part of the canonical history.
 
 ---
 
-## References
-- Genetic Flow (public overview)
-- Security & Audit
-- Legal & Disclaimers
+## 4. What CIP is NOT (Public Clarification)
+- CIP is not a claim of “unhackable” or “unbreakable” security.
+- CIP is a layered approach targeting **measurable resistance goals** and improved auditability.
+
+---
+
+## 5. Cross-References
+- [[10 Security Audit]]
+- [[12. Consensus]]
+- [[20. G-Quadruplex Buffer]]
+- [[30. Genetic Flow]]
+
+---
+
+## Navigation
+← [[10 Security Audit]] | Next: [[12. Consensus]] →
