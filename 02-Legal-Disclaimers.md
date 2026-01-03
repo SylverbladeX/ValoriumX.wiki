@@ -65,29 +65,24 @@ For legal questions or requests, contact:
 ## 02.8. Official Domains, Ticker & Identity Notice
 
 ### Official Websites & Domains
-
 The only official websites and domains associated with Valorium X are:
+- valoriumx.org
+- valoriumx.com
+- vqxai.com
+- sylverblade.com
 
-- [valoriumx.org](https://valoriumx.org)
-- [valorium.com](https://valorium.com)
-- [vqxai.com](https://vqxai.com)
-- [sylverblade.com](https://sylverblade.com)
+Any other website, platform, or domain is not affiliated with Valorium X unless it is explicitly published or announced on one of the official domains above.
 
-Any other website, platform, or domain is **not** affiliated with Valorium X unless it is explicitly published or announced on one of the above official sites.
-
-### Official Token Ticker
-
-The **only** authorized token ticker for Valorium X is: **$VQXAI**
+### Token Ticker (Proposed) + Anti-Impersonation
+Proposed ticker: **VQXAI**.
+Tickers are not globally reserved. Any “VQXAI” token is NOT official unless verified via https://vqxai.com/verify.
 
 > Any other tickers (such as “VLX”, “VALORIUM”, etc.) refer to unrelated entities or projects and are not associated with Valorium X.
 
 ### Impersonation & Fraud Warning
-
 - Beware of phishing, impersonation, or fraudulent websites and tokens.
 - Always verify announcements and updates through the official channels listed above.
 - If in doubt, consult the official sites or contact the Valorium X team before engaging.
-
----
 
 ## 02.9. Official Social Media & Community Channels
 
